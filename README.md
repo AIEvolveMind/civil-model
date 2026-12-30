@@ -25,5 +25,3 @@ The core claim: open-ended novelty is valuable only when it can be audited, meas
 - Robot grafting architecture: cognition / execution / safety separation, task-domain plugin layer
 - Simulated coffee task: 26 solvable curriculum tasks, policy comparison, learning from scratch
 - Reproducible: fixed seed, `PYTHONHASHSEED=0`, golden log, structural audits
-
-## Repository Structure
